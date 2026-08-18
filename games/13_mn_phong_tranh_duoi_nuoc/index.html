@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Phòng Tránh Đuối Nước - Bé Học Vui</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root { --primary: #0284C7; --primary-light: #38BDF8; --accent: #F59E0B; --accent-light: #FBBF24; }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Nunito', sans-serif; min-height: 100vh; background: linear-gradient(160deg, #F0F9FF 0%, #FEF9C3 35%, #FDF2F8 70%, #F0FDF4 100%); background-attachment: fixed; }
+    .wave-bg { position: fixed; bottom: 0; left: 0; width: 100%; height: 100px; pointer-events: none; z-index: 0; }
+    .wave-bg path { fill: rgba(2,132,199,0.06); animation: waveDrift 4s ease-in-out infinite alternate; }
+    @keyframes waveDrift { from { d: path("M0,50 C300,90 500,10 800,50 C1000,90 1200,10 1440,50 L1440,100 L0,100 Z"); } to { d: path("M0,70 C300,30 500,80 800,70 C1000,30 1200,80 1440,70 L1440,100 L0,100 Z"); } }
+    .container { position: relative; z-index: 10; max-width: 800px; margin: 0 auto; padding: clamp(2rem,5vw,4rem) clamp(1rem,3vw,2rem); text-align: center; }
+    .topic-hero { background: rgba(255,255,255,0.8); backdrop-filter: blur(12px); border-radius: 32px; padding: clamp(2rem,4vw,3rem); box-shadow: 0 8px 0 rgba(0,0,0,0.06), 0 16px 30px rgba(0,0,0,0.08); border: 2px solid rgba(255,255,255,0.7); }
+    .topic-hero .hero-emoji { font-size: clamp(4rem,10vw,6rem); display: block; margin-bottom: 1rem; filter: drop-shadow(0 8px 16px rgba(0,0,0,0.15)); }
+    .topic-hero h1 { font-size: clamp(1.5rem,4vw,2.5rem); font-weight: 900; color: var(--primary); margin-bottom: 0.5rem; text-shadow: 0 2px 0 rgba(2,132,199,0.12); }
+    .topic-hero .subtitle { font-size: clamp(0.9rem,2vw,1.1rem); color: #64748B; font-weight: 700; margin-bottom: 2rem; line-height: 1.5; }
+    .topic-info { display: flex; justify-content: center; gap: clamp(0.8rem,2vw,1.5rem); flex-wrap: wrap; margin-bottom: 2rem; }
+    .info-tag { background: linear-gradient(135deg, #E0F2FE, #BAE6FD); color: var(--primary); padding: 0.4rem 1rem; border-radius: 999px; font-size: 0.85rem; font-weight: 800; }
+    .start-btn { display: inline-flex; align-items: center; gap: 0.5rem; background: linear-gradient(135deg, var(--accent), var(--accent-light)); color: white; border: none; border-bottom: 5px solid #D97706; border-radius: 20px; padding: 1rem 2.5rem; font-size: clamp(1.1rem,2.5vw,1.4rem); font-family: 'Nunito',sans-serif; font-weight: 900; cursor: pointer; transition: transform 0.15s ease, box-shadow 0.15s ease; box-shadow: 0 6px 0 #D97706, 0 12px 20px rgba(245,158,11,0.3); text-decoration: none; }
+    .start-btn:hover { transform: translateY(-3px); box-shadow: 0 9px 0 #D97706, 0 18px 28px rgba(245,158,11,0.35); }
+    .start-btn:active { transform: translateY(3px); box-shadow: 0 1px 0 #D97706, 0 4px 10px rgba(245,158,11,0.2); }
+    .back-link { display: inline-block; margin-top: 1.5rem; color: #94A3B8; font-weight: 700; font-size: 0.9rem; text-decoration: none; }
+    .student-select { margin-bottom: 2rem; }
+    .student-select label { font-size: 1rem; font-weight: 800; color: #475569; display: block; margin-bottom: 0.5rem; }
+    .student-select select { font-family: 'Nunito',sans-serif; font-size: 1rem; font-weight: 700; padding: 0.6rem 1.2rem; border-radius: 12px; border: 2px solid #E2E8F0; background: white; color: #1E293B; cursor: pointer; min-width: 200px; }
+  </style>
+</head>
+<body>
+  <div class="wave-bg"><svg viewBox="0 0 1440 100" preserveAspectRatio="none"><path d="M0,50 C300,90 500,10 800,50 C1000,90 1200,10 1440,50 L1440,100 L0,100 Z" /></svg></div>
+  <div class="container">
+    <a href="/games/index.html" style="display:inline-block;margin-bottom:1rem;color:#94A3B8;font-weight:700;text-decoration:none;font-size:0.9rem;">← Trở lại thư viện</a>
+    <div class="topic-hero">
+      <span class="hero-emoji">🌊</span>
+      <h1>Phòng Tránh Đuối Nước</h1>
+      <p class="subtitle">Kỹ năng phòng chống đuối nước và an toàn vùng sông nước<br/>Dành cho học sinh Mầm non (3-6 tuổi)</p>
+      <div class="topic-info">
+        <span class="info-tag">🧒 Mầm non</span>
+        <span class="info-tag">📝 5 câu hỏi</span>
+        <span class="info-tag">⭐ Tích lũy sao</span>
+        <span class="info-tag">🏆 Bảng xếp hạng</span>
+      </div>
+      <div class="student-select">
+        <label for="student-name">Bé chọn tên của mình nhé!</label>
+        <select id="student-name">
+          <option value="">-- Chọn tên --</option>
+          <option value="👦 Bạn A">👦 Bạn A</option>
+          <option value="👧 Bạn B">👧 Bạn B</option>
+          <option value="👦 Bạn C">👦 Bạn C</option>
+          <option value="👧 Bạn D">👧 Bạn D</option>
+          <option value="custom">✏️ Tự nhập tên...</option>
+        </select>
+      </div>
+      <button class="start-btn" onclick="startGame()">🚀 Bắt Đầu Chơi Nào!</button>
+      <br/>
+      <a href="#" class="back-link" onclick="showLeaderboard(); return false;">🏆 Xem bảng xếp hạng</a>
+    </div>
+  </div>
+  <script>
+    let selectedStudent = '';
+    const sel = document.getElementById('student-name');
+    sel.addEventListener('change', () => {
+      if (sel.value === 'custom') {
+        const name = prompt('Bé nhập tên của mình vào đây nè:');
+        if (name && name.trim()) { selectedStudent = '👤 ' + name.trim(); sel.innerHTML = '<option selected>👤 ' + name.trim() + '</option>'; }
+        else { sel.selectedIndex = 0; }
+      } else { selectedStudent = sel.value; }
+    });
+    function startGame() {
+      if (!selectedStudent) { alert('Bé ơi, bé chọn tên của mình đi nha! 😊'); return; }
+      sessionStorage.setItem('studentName', selectedStudent);
+      window.location.href = 'game_01_Bat_dau.html';
+    }
+    function showLeaderboard() {
+      sessionStorage.setItem('studentName', selectedStudent || 'anonymous');
+      window.location.href = 'game_01_Bat_dau.html#leaderboard';
+    }
+  </script>
+</body>
+</html>

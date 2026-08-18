@@ -1,0 +1,26 @@
+{
+  "name": "Bé Học Vui - Trò Chơi Giáo Dục Mầm Non",
+  "short_name": "BéHọcVui",
+  "description": "Nền tảng trò chơi giáo dục tương tác HTML5 cho học sinh mầm non - Phòng tránh đuối nước và an toàn vùng sông nước",
+  "start_url": "/games/index.html",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F0F9FF",
+  "theme_color": "#0284C7",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["education", "games"],
+  "lang": "vi"
+}

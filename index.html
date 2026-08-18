@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Bé Học Vui - Trò Chơi Giáo Dục Mầm Non</title>
+  <meta name="description" content="Nền tảng trò chơi giáo dục tương tác HTML5 cho học sinh mầm non" />
+  <meta name="theme-color" content="#0284C7" />
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="apple-touch-icon" href="/icon-192.png" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Nunito', sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(160deg, #F0F9FF, #FEF9C3 35%, #FDF2F8 70%, #F0FDF4);
+      overflow: hidden;
+    }
+    .loading-screen {
+      text-align: center;
+      animation: fadeIn 0.5s ease;
+    }
+    .loading-screen h1 {
+      font-size: clamp(1.8rem, 5vw, 3rem);
+      color: #0284C7;
+      margin-bottom: 1rem;
+      font-weight: 900;
+    }
+    .loading-screen p {
+      font-size: clamp(1rem, 2.5vw, 1.3rem);
+      color: #64748B;
+      font-weight: 700;
+    }
+    .spinner {
+      width: 60px; height: 60px;
+      margin: 2rem auto;
+      border: 6px solid #E0F2FE;
+      border-top-color: #0284C7;
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: none; } }
+  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="loading-screen">
+    <h1>🎮 Bé Học Vui</h1>
+    <p>Đang tải nền tảng giáo dục...</p>
+    <div class="spinner"></div>
+  </div>
+
+  <script>
+    // Register Service Worker
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('/sw.js', { scope: '/' })
+          .then(reg => console.log('SW registered:', reg.scope))
+          .catch(err => console.error('SW failed:', err));
+      });
+    }
+
+    // Redirect to games library after short delay
+    setTimeout(() => {
+      window.location.href = '/games/index.html';
+    }, 1800);
+  </script>
+</body>
+</html>
